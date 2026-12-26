@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAUAT — Электронды мәзір</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Жоғарғы бөлік (Header) -->
+  <header class="hero">
+    <div class="lang-switch">
+      <button id="btn-kz" class="lang-btn active" onclick="setLang('kz')">ҚАЗ</button>
+      <button id="btn-ru" class="lang-btn" onclick="setLang('ru')">РУС</button>
+    </div>
+
+    <div class="logo-wrap">
+      <div class="logo-circle">
+        <svg viewBox="0 0 64 64" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 34h36c0 10-8 18-18 18s-18-8-18-18z"/>
+          <path d="M50 37h4a5 5 0 0 1 0 10h-5"/>
+          <path d="M22 26c0-4 4-4 4-8"/>
+          <path d="M32 24c0-5 5-5 5-10"/>
+          <path d="M42 26c0-4 4-4 4-8"/>
+          <line x1="12" y1="54" x2="52" y2="54"/>
+        </svg>
+      </div>
+      <h1 class="brand-name">NAUAT</h1>
+      <p class="brand-sub" id="hero-subtitle">Шығыс және Еуропа асханасы</p>
+    </div>
+  </header>
+
+  <!-- Санаттар навигациясы (жабысып тұрады) -->
+  <nav class="categories-nav" id="cat-nav">
+    <!-- JS арқылы толтырылады -->
+  </nav>
+
+  <!-- Іздеу өрісі -->
+  <div class="search-wrap">
+    <input type="text" id="search-input" placeholder="Тағам атауын іздеу..." oninput="renderMenu()">
+  </div>
+
+  <!-- Мәзір тізімі -->
+  <main class="menu-container" id="menu-container">
+    <!-- JS арқылы толтырылады -->
+  </main>
+
+  <!-- Төменгі бөлік (Footer) -->
+  <footer class="footer">
+    <div class="service-badge" id="service-text">Қызмет көрсету 10%</div>
+    <p class="footer-note">NAUAT Restaurant &bull; © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
